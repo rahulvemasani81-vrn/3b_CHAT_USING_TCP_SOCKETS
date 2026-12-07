@@ -33,6 +33,8 @@ while True:
     c.send(msg.encode())
 ~~~
 ## OUPUT
+<img width="1540" height="343" alt="output_client" src="https://github.com/user-attachments/assets/5b50a5c9-1c20-4674-845a-5de9453ee916" />
+
 ## RESULT
 Thus, the python program for creating Chat using TCP Sockets Links was successfully 
 created and executed.
